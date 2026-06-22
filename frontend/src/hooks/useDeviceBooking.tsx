@@ -109,7 +109,7 @@ export function useDeviceBooking(id: string | undefined, user: any, navigate: an
 
             alert('Booking berhasil dikirim dan menunggu konfirmasi kasir.');
             setIsModalOpen(false);
-            navigate('/device');
+            navigate('/devices');
         } catch (err: any) {
             // Log error untuk mempermudah debugging di console browser
             console.error("Detail Error Booking:", err);
